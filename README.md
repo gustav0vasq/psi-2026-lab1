@@ -10,12 +10,20 @@ pytest -v
 psi-lab1            # regenera figuras y tablas en out/
 ```
 
+Para abrir el notebook de la parte común: `pip install -e ".[notebook]"` y `jupyter lab notebooks/`.
+
 ## Uso con Docker
 ```bash
 docker compose build
 docker compose run --rm tests   # pruebas unitarias y de integracion
 docker compose run --rm lab1    # reproduce todas las figuras y tablas en out/
+docker compose up notebook      # JupyterLab en http://localhost:8888 (usar la URL con token del log)
 ```
+
+## Notebook de la parte común
+`notebooks/lab1_parte_comun.ipynb` desarrolla los puntos de las Tareas 1 a 4 (muestreo, DFT, convolución
+y filtros FIR). Importa las funciones de `psi_lab.lab1` y no reimplementa nada; las pruebas formales
+siguen en `tests/lab1/`. Se guarda con las salidas ejecutadas, así se puede leer sin correrlo.
 
 ## Datos
 No se versionan. `datos.py` los descarga o genera (carpeta `data/`, o `PSI_DATOS`).
@@ -159,4 +167,4 @@ def _(salida):                               # salida: Path de la carpeta de sal
 - Si una figura lanza una excepción, el comando falla: no se ocultan errores.
 
 ## Estructura
-`src/psi_lab/lab1/` (código; `caso_imagen/` con un archivo por tema del caso C; `figuras/` con un archivo `fig_*.py` por figura; `ventanas.py` con las ventanas compartidas), `tests/lab1/{unit,integration}/`, `informe/lab1.pdf`.
+`src/psi_lab/lab1/` (código; `caso_imagen/` con un archivo por tema del caso C; `figuras/` con un archivo `fig_*.py` por figura; `ventanas.py` con las ventanas compartidas), `tests/lab1/{unit,integration}/`, `notebooks/` (notebook de la parte común), `informe/lab1.pdf`.

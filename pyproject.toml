@@ -13,6 +13,7 @@ dependencies = ["numpy>=1.26", "matplotlib>=3.8", "scikit-image>=0.22"]
 [project.optional-dependencies]
 caso = ["scipy>=1.11"]
 dev = ["pytest>=8", "ruff>=0.5", "scipy>=1.11"]
+notebook = ["jupyterlab>=4"]
 
 [project.scripts]
 psi-lab1 = "psi_lab.lab1.reproducir:main"
