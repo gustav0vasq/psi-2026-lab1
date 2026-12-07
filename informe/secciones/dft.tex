@@ -33,8 +33,8 @@ tiempo de varias repeticiones (Figura~\ref{fig:dft-tiempos}, izquierda). Si $t\p
 escala log-log se ve una recta de pendiente $p$. La ajustamos solo con $N\ge 256$, porque con $N$
 chico el tiempo lo domina el costo fijo de llamar a la función y no el algoritmo. Para
 \texttt{dft} la pendiente sale cerca de 2, como se espera de $O(N^2)$. Para la FFT la
-pendiente queda cerca de 1, lo que calza con $O(N\log N)$, ya que $\log N$ cambia poco en este
-rango. Con $N=4096$ nuestra \texttt{dft} es del orden de $10^4$ veces más lenta.
+pendiente sale menor que 1: con $N\le 4096$ la FFT tarda microsegundos y todavía pesa el costo
+fijo de la llamada, así que no alcanza a verse su crecimiento $N\log N$. Con $N=4096$ nuestra \texttt{dft} es del orden de $10^4$ veces más lenta.
 
 \begin{figure}[htbp]
   \centering

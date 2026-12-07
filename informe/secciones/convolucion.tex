@@ -44,7 +44,7 @@ de la circular, donde la lineal vale cero.
 y usamos el menor tiempo, para que no influyeran otros programas del computador. En escala log-log
 la directa es una recta de pendiente 1, o sea que su tiempo crece igual que $M$, como dice $O(NM)$
 (Figura~\ref{fig:conv}b). La versión por FFT casi no cambia, porque su costo depende del largo de
-la FFT, la potencia de 2 siguiente a $N+M-1$, y no de $M$: tarda unos 0{,}6~ms en todos los casos,
+la FFT, la potencia de 2 siguiente a $N+M-1$, y no de $M$: tarda menos de 1~ms en todos los casos,
 con un pequeño salto cuando $N+M-1$ pasa de 512 y la FFT sube de 512 a 1024 puntos. En el
 computador donde se generaron las figuras de este informe, la versión por FFT fue más rápida para
 todos los largos probados, desde $M=4$ (\texttt{convolucion\_tiempos.csv}). El largo exacto desde

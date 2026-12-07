@@ -25,7 +25,9 @@ El paquete \texttt{psi\_lab.\allowbreak lab1} tiene un módulo por herramienta (
 este informe sale del código: \texttt{docker compose run --rm lab1} regenera todas en \texttt{out/}, y
 descarga las dos fotos reales del caso C desde un \emph{release} del repositorio (no se versionan datos).
 \texttt{docker compose run --rm tests} corre las pruebas unitarias (propiedades teóricas, no valores
-copiados) y de integración; el CI ejecuta además el análisis estático y las pruebas en Python 3.11 a 3.13.\par}
+copiados) y de integración; el CI ejecuta además el análisis estático y las pruebas en Python 3.11 a 3.13. El notebook
+\texttt{notebooks/lab1\_parte\_comun.ipynb} desarrolla paso a paso las Tareas 1 a 4 usando las
+funciones del paquete (\texttt{docker compose up notebook} lo abre en JupyterLab).\par}
 
 \paragraph{Funciones de bibliotecas usadas.}
 En la parte común solo se usa NumPy para el cálculo; \texttt{np.fft}, \texttt{np.convolve} y
